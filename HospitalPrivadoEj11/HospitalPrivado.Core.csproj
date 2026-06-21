@@ -41,10 +41,16 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="Entities\Especialidades.cs" />
+    <Compile Include="Entities\Especialidad.cs" />
+    <Compile Include="Enum\Estado.cs" />
+    <Compile Include="Entities\Estudio.cs" />
     <Compile Include="Entities\Medico.cs" />
     <Compile Include="Entities\Paciente.cs" />
+    <Compile Include="Entities\Persona.cs" />
+    <Compile Include="Entities\TipoEstudio.cs" />
+    <Compile Include="Entities\Turno.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Service\HospitalServices.cs" />
   </ItemGroup>
   <ItemGroup>
     <Folder Include="Interface\" />

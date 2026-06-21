@@ -4,9 +4,10 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace HospitalPrivadoEj11.Entities
+namespace HospitalPrivadoEj11.Service
 {
-    public class Especialidades
+    public class HospitalServices
     {
+
     }
 }

@@ -76,5 +76,11 @@
   <ItemGroup>
     <None Include="App.config" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\HospitalPrivadoEj11\HospitalPrivado.Core.csproj">
+      <Project>{75293799-a925-442d-a69e-9b2e10d12691}</Project>
+      <Name>HospitalPrivado.Core</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
